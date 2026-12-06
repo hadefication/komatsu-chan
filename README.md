@@ -4,12 +4,7 @@ A friendly assistant plugin for [Claude Code](https://docs.anthropic.com/en/docs
 
 Named after Komatsu from Toriko — the loyal, resourceful partner who makes everything work through skill and dedication, not brute force.
 
-## Install
-
-```
-/plugin marketplace add hadefication/komatsu-chan
-/plugin install komatsu-chan@komatsu-chan
-```
+> **Retired.** komatsu-chan is no longer maintained and should not be installed. This repository is archived and kept for reference only.
 
 ## Getting Started
 
